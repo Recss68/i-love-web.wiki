@@ -63,4 +63,4 @@
 ### Link naar de vragenlijst in je Learning Journal en schrijf een reflectie op je Lerend vermogen t.o.v. Sprint 7.
 
 * [Vragenlijst Sprint 7](https://github.com/Recss68/i-love-web/wiki/Vragenlijst-%E2%80%90-Sprint-7)
-* In vergelijking tot de vorige vragenlijst heb ik kleine verbeteringen gehad zoals de werking van express en liquid filters. 
+* In vergelijking met de vorige vragenlijst zie ik dat ik kleine verbeteringen heb gemaakt. Zo weet ik nu waarom een Express-server opnieuw opgestart moet worden na wijzigingen in de code. Ook begrijp ik beter hoe Liquid filters werken en hoe ik ze kan toepassen om data duidelijker te tonen in de front-end. Deze stappen helpen mij om mijn project technisch beter te onderbouwen en gerichter aan te passen.
