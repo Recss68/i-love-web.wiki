@@ -1,6 +1,6 @@
 4-4-2025 - Vragenlijst / Zelf Test
 
-1.Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt - **3** pnt, ik denk wel dat ik kan struikelen over mn woorden als ik het moet uitleggen, maar ik kan het wel toepassen.
+1.Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt - **3** pnt
 
 2.Ik weet wat het doel van package.json isen heb hier aanpassingen ingemaakt - **3** pnt
 
@@ -8,7 +8,7 @@
 
 4.Ik kanmet commando’s in de terminal een NodeJSproject stoppen en starten - **3** pnt
 
-5.Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen - **3** pnt
+5.Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen - **3** pnt ( v )
 
 6.Ik heb een strategie voor debuggen inNodeJS - **3** pnt
 
@@ -24,7 +24,7 @@
 
 12.Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderenvan een pagina - **3** pnt
 
-13.Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken - **2** pnt
+13.Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken - **3** pnt ( v )
 
 14.Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view - **3** pnt
 
@@ -42,7 +42,7 @@
 
 21.Ik snap wat het async keyword doet in JavaScript code - **1** pnt
 
-22.Ik weetwat het doel is van een try/catch block en kanhet gebruiken bijhet parsenvan JSON - **1** pnt
+22.Ik weet wat het doel is van een try/catch block en kanhet gebruiken bijhet parsenvan JSON - **1** pnt
 
 23.Ik begrijphet verschil tussenclient-side JavaScript enserver-side JavaScript en wanneer ik welkehet handigst inkan zetten - **3** pnt
 
@@ -56,8 +56,11 @@
 
 ### Geef een korte samenvatting van jouw score en antwoorden op de vragenlijst. Welke onderdelen kan je al goed? Van welke onderdelen weet je nog niet goed wat het is? 
 
-* 
+* Ik heb 62 punten behaald, mijn verbeter punten waren de bullet 5 en 13, 
+5 = Een Express-server moet vaak opnieuw opgestart worden omdat wijzigingen in je code (zoals routes of logica) niet automatisch worden geladen. De server draait namelijk op de versie van de code die actief was bij het starten. Om de aanpassingen door te voeren, moet je de server herstarten zodat hij de nieuwste versie van je code gebruikt.
+13 = Ik heb van mede studenten tips gekregen van hoe de liquid filters krijgen en heb dit ook kunnen toepassen.
 
 ### Link naar de vragenlijst in je Learning Journal en schrijf een reflectie op je Lerend vermogen t.o.v. Sprint 7.
 
-* 
+* [Vragenlijst Sprint 7](https://github.com/Recss68/i-love-web/wiki/Vragenlijst-%E2%80%90-Sprint-7)
+* In vergelijking tot de vorige vragenlijst heb ik kleine verbeteringen gehad zoals de werking van express en liquid filters. 
