@@ -60,6 +60,9 @@
 5 = Een Express-server moet vaak opnieuw opgestart worden omdat wijzigingen in je code (zoals routes of logica) niet automatisch worden geladen. De server draait namelijk op de versie van de code die actief was bij het starten. Om de aanpassingen door te voeren, moet je de server herstarten zodat hij de nieuwste versie van je code gebruikt.
 13 = Ik heb van mede studenten tips gekregen van hoe de liquid filters krijgen en heb dit ook kunnen toepassen.
 
+> Wat ging er minder
+* De async, try en catch weet ik nogsteeds niet precies wat helemaal de bedoeling hiervan is, dus meer research kan ook hier op gedaan worden.
+
 ### Link naar de vragenlijst in je Learning Journal en schrijf een reflectie op je Lerend vermogen t.o.v. Sprint 7.
 
 * [Vragenlijst Sprint 7](https://github.com/Recss68/i-love-web/wiki/Vragenlijst-%E2%80%90-Sprint-7)
