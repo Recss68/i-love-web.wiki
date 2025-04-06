@@ -50,6 +50,10 @@
 
 25.Ik kan formulier data die is ge-POST door middelvan een POST of PATCHHTTP request opslaan in de REST API - 3 pnt
 
+
+***
+
+
 ### Geef een korte samenvatting van jouw score en antwoorden op de vragenlijst. Welke onderdelen kan je al goed? Van welke onderdelen weet je nog niet goed wat het is? 
 
 * Ik heb een score van 60 gekregen als uitslg. Ik merk dat het goed gaat met liquid, ondanks dat het nieuw is. Express en werken met API's heb ik voorheen al gedaan dus ik heb een sterke basis om hiermee aan de slag te gaan.
