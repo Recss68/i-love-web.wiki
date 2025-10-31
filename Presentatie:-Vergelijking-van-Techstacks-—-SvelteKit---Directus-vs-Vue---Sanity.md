@@ -1,4 +1,4 @@
-## 🧱 Inleiding
+## Inleiding
 In ons project maken wij gebruik van **SvelteKit** als front-end framework en **Directus** als headless CMS.  
 Daarnaast hebben wij een **zelfonderzoek** uitgevoerd naar een alternatieve stack: **Vue.js** in combinatie met **Sanity.io**.  
 
