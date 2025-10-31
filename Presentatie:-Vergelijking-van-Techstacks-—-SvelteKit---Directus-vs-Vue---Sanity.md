@@ -72,12 +72,41 @@ Doel van deze vergelijking:
 
 ## 💬 Conclusie
 
-### ✅ Sterke punten van onze keuze (SvelteKit + Directus)
-- Volledige **controle** over data, backend en hosting.  
-- **Open-source** en uitbreidbaar naar complexe projecten.  
-- **SSR standaard ingebouwd** voor optimale performance en SEO.  
-- Geschikt voor **grotere applicaties of educatieve platforms**.
+### ✅ Sterke punten van Vue + Sanity
+- Eenvoudige setup, geen eigen server nodig.  
+- Snelle ontwikkelcyclus — ideaal voor kleine tot middelgrote projecten.  
+- Sanity Studio biedt uitstekende ervaring voor contentbeheerders.  
+- Minder onderhoud (cloud-gehost, automatisch schaalbaar).  
+- Perfect voor **marketingwebsites, portfolio’s of educatieve projecten**.
+
+### ⚠️ Zwakke punten van Vue + Sanity
+- Minder controle over database (alles via Sanity API).  
+- Geen directe SQL-toegang — minder geschikt voor complexe datarelaties.  
+- Afhankelijk van externe Sanity-infrastructuur.
+
+---
+
+### ✅ Sterke punten van SvelteKit + Directus
+- Volledige controle over data en backend.  
+- Open-source en self-hosted — privacy en maatwerk.  
+- Ideaal voor **grote of datagedreven applicaties**.  
+- SvelteKit biedt SSR en API endpoints standaard.
 
 ### ⚠️ Zwakke punten van SvelteKit + Directus
 - Complexere setup (database + server vereist).  
-- Iets minder gebruiksv
+- Minder gebruiksvriendelijk voor contentbeheerders.  
+- Kleinere community dan Vue + Sanity.  
+- Meer onderhoud op lange termijn.
+
+---
+
+## 🧭 Aanbeveling voor dit project
+Voor ons project is **Vue + Sanity** de beste keuze, omdat:
+- We snel een werkende frontend + CMS wilden opzetten.  
+- We geen complexe backend nodig hebben.  
+- Contentbeheer eenvoudig moest blijven.  
+- Het schaalbaar, modern en onderhoudsarm moest zijn.  
+
+Voor grotere of data-intensieve projecten zou **SvelteKit + Directus** een goede keuze zijn,  
+maar voor een schoolproject met nadruk op **snelle ontwikkeling, gebruiksvriendelijkheid en design**  
+is **Vue + Sanity** de meest efficiënte oplossing. 🚀
